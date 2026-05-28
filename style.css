@@ -1,0 +1,351 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+    font-family:'Poppins',sans-serif;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    position:relative;
+    overflow:hidden;
+}
+
+/* ================= LEFT ================= */
+
+.left{
+    width:50%;
+    background:#f5f5f5;
+    position:relative;
+}
+
+.logo{
+    position:absolute;
+    top:52px;
+    left:52px;
+    font-size:34px;
+    font-weight:700;
+    letter-spacing:1px;
+    color:#0d2b25;
+}
+
+/* SEARCH */
+
+.search-box{
+    position:absolute;
+    top:40px;
+    left:268px;
+    width:345px;
+    height:50px;
+    background:#ececec;
+    border-radius:30px;
+    display:flex;
+    align-items:center;
+    padding-left:22px;
+}
+
+.search-box ion-icon{
+    font-size:22px;
+    color:#5d5d5d;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    margin-left:12px;
+    font-size:17px;
+    color:#666;
+    font-family:'Poppins',sans-serif;
+}
+
+/* VERTICAL */
+
+.vertical-text{
+    position:absolute;
+    left:55px;
+    top:250px;
+    writing-mode:vertical-rl;
+    transform:rotate(180deg);
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:84px;
+    font-style:italic;
+    color:#0d2b25;
+}
+
+/* CLASSIFICATION */
+
+.classification{
+    position:absolute;
+    top:170px;
+    left:282px;
+    width:212px;
+}
+
+.item{
+    position:relative;
+    padding-bottom:22px;
+    margin-bottom:22px;
+    border-bottom:1px solid #dddddd;
+}
+
+.item:last-child{
+    border:none;
+}
+
+.item::before{
+    content:'';
+    position:absolute;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#d34b41;
+    left:-28px;
+    top:12px;
+}
+
+.item h3{
+    font-size:18px;
+    font-weight:600;
+    color:#111;
+    margin-bottom:7px;
+}
+
+.item p{
+    font-size:17px;
+    color:#2b2b2b;
+}
+
+/* ================= CENTER ================= */
+
+.center{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    z-index:100;
+}
+
+/* GLASS */
+
+.glass{
+    width:390px;
+    height:760px;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* IMAGE */
+
+.glass img{
+    width:600px;
+    object-fit:contain;
+    filter:
+    drop-shadow(0 12px 25px rgba(0,0,0,0.25));
+}
+
+/* SHINE */
+
+.glass-shine{
+    position:absolute;
+    width:85px;
+    height:580px;
+    background:rgba(255,255,255,0.13);
+    left:88px;
+    top:75px;
+    border-radius:50px;
+    transform:rotate(-8deg);
+}
+
+/* ================= RIGHT ================= */
+
+.right{
+    width:50%;
+    margin-left:auto;
+    background:
+    radial-gradient(circle at top right,#d74a3d,#ba211b 65%);
+    position:relative;
+}
+
+/* NAV */
+
+nav{
+    position:absolute;
+    top:54px;
+    left:95px;
+    width:520px;
+    display:flex;
+    justify-content:space-between;
+}
+
+nav a{
+    text-decoration:none;
+    color:#fff;
+    font-size:18px;
+    font-weight:400;
+}
+
+/* CONTENT */
+
+.content{
+    position:absolute;
+    top:160px;
+    left:302px;
+}
+
+.content h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:68px;
+    line-height:0.93;
+    color:#fff;
+    font-weight:400;
+    margin-bottom:30px;
+}
+
+/* ================= DETAILS ================= */
+
+.details-box{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    margin-bottom:20px;
+}
+
+/* BUG */
+
+.bug-icon{
+    text-align:center;
+    width:90px;
+}
+
+.bug-icon ion-icon{
+    font-size:68px;
+    color:#f6d9b3;
+}
+
+.bug-icon p{
+    margin-top:8px;
+    color:#fff;
+    font-size:18px;
+}
+
+/* LINE */
+
+.line{
+    width:1px;
+    height:170px;
+    background:rgba(255,255,255,0.45);
+}
+
+/* DETAILS */
+
+.details{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.details p{
+    display:flex;
+    align-items:flex-start;
+    gap:16px;
+
+    color:#fff;
+    font-size:20px;
+    line-height:1.4;
+}
+
+/* ICON */
+
+.details .icon{
+    font-size:26px;
+    color:#f5d08d;
+    margin-top:2px;
+}
+
+/* TEXT */
+
+.details .text{
+    display:flex;
+    flex-direction:column;
+    font-size:18px;
+    line-height:1.7;
+}
+
+/* PRICE */
+
+.price{
+    font-size:30px;
+    color:#f5d08d;
+    font-weight:700;
+    margin-bottom:15px;
+    letter-spacing:1px;
+}
+
+/* TOGGLE */
+
+.toggle{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:24px;
+}
+
+.switch{
+    width:42px;
+    height:24px;
+    border-radius:20px;
+    background:#f3cfc5;
+    position:relative;
+}
+
+.switch::before{
+    content:'';
+    position:absolute;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#fff;
+    top:3px;
+    left:3px;
+}
+
+.toggle span{
+    color:#fff;
+    font-size:18px;
+    font-weight:400;
+}
+
+/* BUTTON */
+
+button{
+    margin-top:2px;
+    width:285px;
+    height:66px;
+    border:none;
+    border-radius:14px;
+    background:#e8cf99;
+    font-size:18px;
+    font-weight:500;
+    color:#111;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
